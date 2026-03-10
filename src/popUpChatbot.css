@@ -1,0 +1,16 @@
+/* popUpChatbot.css */
+#biologyChatbot {
+    font-size: 14px;
+}
+
+#chatWindow div {
+    margin-bottom: 5px;
+}
+
+#chatWindow div:nth-child(odd) {
+    background-color: #E6FFE6; /* Light green message bubble */
+}
+
+#chatWindow div:nth-child(even) {
+    background-color: #FFFFFF; /* White message bubble */
+}
